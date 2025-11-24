@@ -1,0 +1,66 @@
+# ================================
+# Node & Build Artifacts
+# ================================
+node_modules/
+dist/
+build/
+tmp/
+temp/
+
+# ================================
+# Environment Variables
+# ================================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# ================================
+# Playwright
+# ================================
+playwright-report/
+test-results/
+blob-report/
+*.log
+
+# Installed browser binaries (optional, they are large)
+# Comment out if you WANT to commit browsers
+# playwright/.cache/
+# playwright/chromium/
+# playwright/firefox/
+# playwright/webkit/
+
+# ================================
+# Logs
+# ================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+debug.log
+*.log
+
+# ================================
+# OS / Editor Junk Files
+# ================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ================================
+# ChromaDB data
+# ================================
+chroma/
+chroma.sqlite3
+chroma-index/
+vectorstore/
+db/
+
+# ================================
+# Optional: Test Output
+# ================================
+coverage/
+*.tsbuildinfo
