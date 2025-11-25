@@ -3,10 +3,15 @@ import { selectors } from "./selectors.js";
 
 export async function crawlBookDetail(url: string) {
 	return await loadPage(url, async (page, browser) => {
-		const description = await page.$eval(
-			selectors.details.description,
-			(el) => el.textContent.trim() || null
-		);
+		let description = null;
+		const descEl = await page.$(selectors.details.description);
+
+		if (descEl) {
+			description = await descEl.evaluate((el: any) =>
+				el.textContent?.trim()
+			);
+		}
+
 		const availability = await page.$eval(
 			selectors.details.availability,
 			(el) => el.textContent.trim() || null

@@ -64,3 +64,6 @@ db/
 # ================================
 coverage/
 *.tsbuildinfo
+
+data/
+tests/

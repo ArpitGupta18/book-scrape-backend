@@ -8,7 +8,7 @@ export const selectors = {
 		link: "h3>a",
 	},
 	details: {
-		description: "#product_description ~ p",
+		description: "#product_description~p",
 		availability: ".instock.availability",
 		productInfo: "table.table.table-striped tr",
 		category: "ul.breadcrumb li:nth-child(3) > a",
